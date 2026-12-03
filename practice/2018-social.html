@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- LOCKED VERSION - 2018 Social Interactive - Cleaned - Do not change without explicit notice -->
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -25,15 +26,8 @@
       --brand-navy: #1b2b5b;
       --brand-blue: #1764c0;
     }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      -webkit-text-size-adjust: 100%;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.65;
@@ -43,7 +37,6 @@
       padding: clamp(0.75rem, 3vw, 2rem) clamp(0.5rem, 2.5vw, 1.25rem);
       overflow-x: hidden;
     }
-
     .container {
       width: 100%;
       max-width: 880px;
@@ -54,14 +47,12 @@
       box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
       border: 1px solid var(--border-light);
     }
-
     .exam-header {
       text-align: center;
       border-bottom: 2px solid var(--border-light);
       padding-bottom: 1.25rem;
       margin-bottom: 1.75rem;
     }
-
     .exam-header h1 {
       font-size: clamp(1.05rem, 2.8vw, 1.35rem);
       line-height: 1.35;
@@ -69,7 +60,6 @@
       color: var(--text-main);
       letter-spacing: 0.01em;
     }
-
     .exam-header h2 {
       font-size: clamp(0.95rem, 2.3vw, 1.1rem);
       font-weight: 600;
@@ -77,13 +67,7 @@
       margin: 0 0 0.5rem 0;
       color: var(--text-muted);
     }
-
-    .exam-header p {
-      margin: 0.25rem 0 0 0;
-      font-size: 0.95rem;
-      color: var(--text-main);
-    }
-
+    .exam-header p { margin: 0.25rem 0 0 0; font-size: 0.95rem; color: var(--text-main); }
     .exam-meta {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
@@ -96,7 +80,6 @@
       border-radius: 8px;
       text-align: left;
     }
-
     .question-card {
       margin-bottom: 1.5rem;
       padding-bottom: 1.5rem;
@@ -104,20 +87,13 @@
       overflow-wrap: break-word;
       word-wrap: break-word;
     }
-
-    .question-card:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-
+    .question-card:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
     .question-text {
       font-weight: 600;
       font-size: clamp(0.98rem, 2.2vw, 1.05rem);
       margin-bottom: 0.85rem;
       color: var(--text-main);
     }
-
     .options-list {
       list-style: none;
       padding: 0;
@@ -126,52 +102,22 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0.55rem 1.25rem;
     }
-
     @media (max-width: 640px) {
-      .options-list {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 0.45rem;
-      }
-      .exam-meta {
-        grid-template-columns: 1fr;
-      }
+      .options-list { grid-template-columns: minmax(0, 1fr); gap: 0.45rem; }
+      .exam-meta { grid-template-columns: 1fr; }
     }
-
     .options-list li {
-      padding: 0.5rem 0.75rem;
+      padding: 0;
       border-radius: 8px;
-      background-color: #fcfcfd;
-      border: 1px solid #f1f5f9;
+      background-color: transparent;
+      border: none;
       min-width: 0;
       overflow-x: auto;
     }
-
-    .options-list li strong {
-      color: var(--accent);
-      margin-right: 0.35rem;
-    }
-
-    /* Prevent wide MathJax expressions from breaking mobile viewport */
-    mjx-container {
-      max-width: 100%;
-      overflow-x: auto;
-      overflow-y: hidden;
-      vertical-align: middle;
-    }
-
-    /* Responsive SVG & Tables */
-    .question-card svg {
-      max-width: 100%;
-      height: auto;
-    }
-
-    .question-card table {
-      width: 100%;
-      font-size: 0.95rem;
-    }
-
-
-    /* MathMadeEasy identity: kept visually separate from the EAES exam header */
+    .options-list li strong { color: var(--accent); margin-right: 0.35rem; }
+    mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; }
+    .question-card svg { max-width: 100%; height: auto; }
+    .question-card table { width: 100%; font-size: 0.95rem; }
     .brand-header {
       display: flex;
       align-items: center;
@@ -181,7 +127,6 @@
       margin-bottom: 1.25rem;
       border-bottom: 1px solid var(--border-light);
     }
-
     .brand-name {
       color: var(--brand-navy);
       font-size: 1.15rem;
@@ -190,23 +135,9 @@
       letter-spacing: -0.025em;
       text-decoration: none;
     }
-
-    .brand-name span {
-      color: var(--brand-blue);
-    }
-
-    .brand-back {
-      color: var(--brand-blue);
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-decoration: none;
-    }
-
-    .brand-back:hover,
-    .brand-name:hover {
-      text-decoration: underline;
-    }
-
+    .brand-name span { color: var(--brand-blue); }
+    .brand-back { color: var(--brand-blue); font-size: 0.88rem; font-weight: 600; text-decoration: none; }
+    .brand-back:hover, .brand-name:hover { text-decoration: underline; }
     .resource-intro {
       margin: 0 0 1.25rem;
       padding: 1.1rem 1.15rem;
@@ -215,30 +146,9 @@
       border-left: 4px solid var(--brand-blue);
       border-radius: 8px;
     }
-
-    .resource-intro h1 {
-      margin: 0;
-      color: var(--brand-navy);
-      font-size: clamp(1.3rem, 3vw, 1.7rem);
-      line-height: 1.25;
-    }
-
-    .resource-subtitle {
-      margin: 0.3rem 0 0;
-      color: var(--text-muted);
-      font-size: 1rem;
-      font-weight: 600;
-    }
-
-    .resource-details {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem 1rem;
-      margin-top: 0.75rem;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-    }
-
+    .resource-intro h1 { margin: 0; color: var(--brand-navy); font-size: clamp(1.3rem, 3vw, 1.7rem); line-height: 1.25; }
+    .resource-subtitle { margin: 0.3rem 0 0; color: var(--text-muted); font-size: 1rem; font-weight: 600; }
+    .resource-details { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; margin-top: 0.75rem; color: var(--text-muted); font-size: 0.85rem; }
     .resource-disclaimer {
       margin: 0 0 1.5rem;
       padding: 0.85rem 1rem;
@@ -249,11 +159,7 @@
       font-size: 0.86rem;
       line-height: 1.55;
     }
-
-    .resource-disclaimer strong {
-      color: var(--brand-navy);
-    }
-
+    .resource-disclaimer strong { color: var(--brand-navy); }
     .site-footer {
       margin-top: 1.75rem;
       padding-top: 1rem;
@@ -262,136 +168,147 @@
       text-align: center;
       font-size: 0.82rem;
     }
-
-    .site-footer a {
-      color: var(--brand-blue);
-      font-weight: 600;
-      text-decoration: none;
-    }
-
+    .site-footer a { color: var(--brand-blue); font-weight: 600; text-decoration: none; }
     @media (max-width: 480px) {
-      .brand-header {
-        align-items: flex-start;
-      }
-      .brand-back {
-        text-align: right;
-        max-width: 9rem;
-      }
-      .resource-intro {
-        padding: 0.9rem;
-      }
+      .brand-header { align-items: flex-start; }
+      .brand-back { text-align: right; max-width: 9rem; }
+      .resource-intro { padding: 0.9rem; }
     }
-
-    /* Smooth, Readable Exam Booklet Print Layout */
+    /* Quiz additions - same visual language, no solution panels */
+    .quiz-bar {
+      position: sticky;
+      top: 0.5rem;
+      z-index: 10;
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      margin: 0 0 1.5rem;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem 1rem;
+    }
+    .quiz-score { font-weight: 800; color: var(--brand-navy); font-size: 1rem; }
+    .quiz-score span { color: var(--text-muted); font-weight: 600; }
+    .quiz-progress { flex: 1 1 180px; height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; min-width: 140px; }
+    .quiz-progress-fill { height: 100%; width: 0%; background: var(--brand-blue); transition: width 0.2s ease; }
+    .quiz-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-left: auto; }
+    .quiz-btn {
+      appearance: none;
+      border: 1px solid var(--brand-blue);
+      background: var(--brand-blue);
+      color: #fff;
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .quiz-btn.secondary { background: #fff; color: var(--brand-blue); }
+    .quiz-btn:hover { filter: brightness(0.96); }
+    .quiz-btn:focus-visible, .option-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .quiz-hint { width: 100%; margin: 0; color: var(--text-muted); font-size: 0.86rem; line-height: 1.45; }
+    .option-btn {
+      display: block;
+      width: 100%;
+      text-align: left;
+      font: inherit;
+      color: inherit;
+      background-color: #fcfcfd;
+      border: 1px solid #f1f5f9;
+      border-radius: 8px;
+      padding: 0.5rem 0.75rem;
+      cursor: pointer;
+    }
+    .option-btn:hover:not(:disabled) { background: #eef2ff; border-color: #c7d2fe; }
+    .option-btn:disabled { cursor: default; opacity: 1; }
+    .option-btn.is-correct { background: #dcfce7; border-color: #22c55e; }
+    .option-btn.is-wrong { background: #fee2e2; border-color: #f87171; }
+    .option-btn.is-selected { font-weight: 600; }
+    .option-btn.is-correct::after { content: " ✓"; font-weight: 800; }
+    .option-btn.is-wrong::after { content: " ✕"; font-weight: 800; }
+    .feedback { margin: 0.6rem 0 0; font-size: 0.92rem; font-weight: 700; min-height: 1.35em; line-height: 1.4; }
+    .feedback.correct { color: #15803d; }
+    .feedback.wrong { color: #b91c1c; }
+    .feedback.revealed { color: #475569; }
+    .final-panel {
+      margin: 1.75rem 0 0;
+      padding: 1.25rem 1.15rem;
+      border: 1px solid var(--border-light);
+      border-left: 4px solid var(--brand-blue);
+      border-radius: 8px;
+      background: #f8fafc;
+      text-align: center;
+    }
+    .final-panel[hidden] { display: none; }
+    .answer-key-print { display: none; }
+    .final-panel h2 { margin: 0 0 0.35rem; color: var(--brand-navy); font-size: 1.25rem; }
+    .final-panel p { margin: 0.25rem 0 0.9rem; color: var(--text-muted); }
+    .final-score { font-size: 1.6rem; font-weight: 800; color: var(--text-main); }
     @media print {
-      @page {
-        size: letter;
-        margin: 0.55in 0.6in;
-      }
-      body {
-        background: #ffffff;
-        color: #000000;
-        font-size: 10.5pt;
-        line-height: 1.4;
-        padding: 0;
-        margin: 0;
-        overflow: visible;
-      }
-      .container {
-        box-shadow: none;
-        border: none;
-        border-radius: 0;
-        max-width: 100%;
-        padding: 0;
-        margin: 0;
-      }
-      .brand-header {
-        padding-bottom: 0.35rem;
-        margin-bottom: 0.55rem;
-      }
+      @page { size: letter; margin: 0.55in 0.6in; }
+      body { background: #ffffff; color: #000000; font-size: 10.5pt; line-height: 1.4; padding: 0; margin: 0; overflow: visible; }
+      .container { box-shadow: none; border: none; border-radius: 0; max-width: 100%; padding: 0; margin: 0; }
+      .brand-header { padding-bottom: 0.35rem; margin-bottom: 0.55rem; }
       .brand-name { font-size: 11pt; }
       .brand-back { display: none; }
-      .resource-intro {
-        margin-bottom: 0.55rem;
-        padding: 0.45rem 0.6rem;
-        background: #ffffff;
-      }
+      .resource-intro { margin-bottom: 0.55rem; padding: 0.45rem 0.6rem; background: #ffffff; }
       .resource-intro h1 { font-size: 13pt; }
       .resource-subtitle { font-size: 9.5pt; }
       .resource-details { margin-top: 0.25rem; font-size: 8.5pt; }
-      .resource-disclaimer {
-        margin-bottom: 0.8rem;
-        padding: 0.45rem 0.6rem;
-        font-size: 8.5pt;
-      }
+      .resource-disclaimer { margin-bottom: 0.8rem; padding: 0.45rem 0.6rem; font-size: 8.5pt; }
       .site-footer { margin-top: 0.7rem; padding-top: 0.4rem; font-size: 8pt; }
-      .exam-header {
-        padding-bottom: 0.65rem;
-        margin-bottom: 0.85rem;
-        border-bottom-width: 1.5px;
-      }
-      .exam-header h1 {
-        font-size: 12.5pt;
-        margin-bottom: 0.15rem;
-      }
-      .exam-header h2 {
-        font-size: 10.5pt;
-        margin-bottom: 0.2rem;
-        color: #111827;
-      }
-      .exam-header p {
-        font-size: 10pt;
-      }
-      .exam-meta {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.25rem 1rem;
-        font-size: 9.5pt;
-        margin-top: 0.5rem;
-        padding: 0.45rem 0.65rem;
-        background: #f8fafc;
-        border: 1px solid #e2e8f0;
-      }
-      .question-card {
-        break-inside: avoid;
-        page-break-inside: avoid;
-        margin-bottom: 0.65rem;
-        padding-bottom: 0.65rem;
-        border-bottom: none;
-      }
-      .question-text {
-        font-size: 10.5pt;
-        line-height: 1.38;
-        margin-bottom: 0.35rem;
-      }
-      .options-list {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.2rem 1rem;
-      }
-      .options-list li {
-        border: none;
-        background: transparent;
-        padding: 0.15rem 0.25rem;
-        font-size: 10pt;
-        line-height: 1.35;
-        overflow: visible;
-      }
-      .options-list li strong {
-        color: #000000;
-      }
-      .question-card svg {
-        max-height: 165px;
-        width: auto;
-      }
+      .exam-header { padding-bottom: 0.65rem; margin-bottom: 0.85rem; border-bottom-width: 1.5px; }
+      .exam-header h1 { font-size: 12.5pt; margin-bottom: 0.15rem; }
+      .exam-header h2 { font-size: 10.5pt; margin-bottom: 0.2rem; color: #111827; }
+      .exam-header p { font-size: 10pt; }
+      .exam-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.25rem 1rem; font-size: 9.5pt; margin-top: 0.5rem; padding: 0.45rem 0.65rem; background: #f8fafc; border: 1px solid #e2e8f0; }
+      .question-card { break-inside: avoid; page-break-inside: avoid; margin-bottom: 0.65rem; padding-bottom: 0.65rem; border-bottom: none; }
+      .question-text { font-size: 10.5pt; line-height: 1.38; margin-bottom: 0.35rem; }
+      .options-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.2rem 1rem; }
+      .options-list li { border: none; background: transparent; padding: 0.15rem 0.25rem; font-size: 10pt; line-height: 1.35; overflow: visible; }
+      .options-list li strong { color: #000000; }
+      .question-card svg { max-height: 165px; width: auto; }
+      .quiz-bar, .feedback, .final-panel { display: none !important; }
+      .option-btn { border: none; background: transparent; padding: 0.15rem 0.25rem; font-size: 10pt; line-height: 1.35; }
+      .option-btn::after { content: none !important; }
+      .answer-key-print { display: block !important; page-break-before: always; break-before: page; margin-top: 0; padding-top: 0; }
+      .answer-key-print h2 { font-size: 13pt; color: #0f2a44; margin: 0 0 0.25rem; }
+      .answer-key-note { font-size: 9.5pt; color: #475569; margin: 0 0 0.6rem; }
+      .answer-key-grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); grid-template-rows: repeat(7, auto); grid-auto-flow: column; gap: 0.3rem; }
+      .answer-key-grid div { border: 1px solid #cbd5e1; border-radius: 4px; padding: 0.3rem 0.5rem; font-size: 10.5pt; display: flex; justify-content: space-between; }
+      .answer-key-grid div span { color: #475569; }
+      .answer-key-grid div strong { color: #000000; }
     }
   </style>
+
+<style>
+  .practice-instructions {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    margin: 0 0 1rem;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--text-main);
+  }
+  .practice-instructions p { margin: 0.35rem 0; }
+  .practice-instructions p:first-child { margin-top: 0; }
+  .practice-instructions p:last-child { margin-bottom: 0; font-weight: 700; }
+  @media print { .practice-instructions { display: none !important; } }
+</style>
 </head>
+
 <body>
   <div class="container">
     <div class="brand-header">
       <a class="brand-name" href="https://mathmadeeasybetty.com/" aria-label="MathMadeEasy home">Math<span>Made</span>Easy</a>
       <a class="brand-back" href="https://mathmadeeasybetty.com/">← Back to MathMadeEasy</a>
     </div>
-
     <section class="resource-intro" aria-labelledby="resource-title">
       <h1 id="resource-title">Mathematics Grade 12 National Examination</h1>
       <p class="resource-subtitle">HAMLE 2018 E.C / JULY 2026 G.C</p>
@@ -401,301 +318,286 @@
         <span>Time Allowed: 3 Hours</span>
       </div>
     </section>
-
- <aside class="resource-disclaimer" aria-label="Important information">
-  <strong>About this resource:</strong>
-
-  <p>
-    This is an unofficial, community-sourced compilation of a previously administered
-    Ethiopian Grade 12 National Examination (ESSLCE), prepared for educational and
-    exam-preparation purposes. It is not an official publication of the Educational
-    Assessment and Examinations Service (EAES), and EAES has not reviewed or endorsed it.
-  </p>
-
-  <p>
-    These questions are from a past examination and are
-    <strong>not predictive of future exam content</strong>.
-    They are provided to help students practice, not to preview an upcoming examination.
-  </p>
-
-  <p>
-    Provided free for student and educational use.
-    <strong>Unauthorized use, resale, or redistribution is prohibited.</strong>
-  </p>
-</aside>
-    
-
+        <section class="practice-instructions" aria-label="How to practice">
+      <p>Take your time, work independently, and do your best on all 60 questions.</p>
+      <p>Choose carefully: Your first answer is final for each question, so take a moment to think before clicking.</p>
+      <p>Get instant feedback: Correct answers turn green with a check mark. Incorrect answers turn red.</p>
+      <p>Keep going: Don't worry about mistakes. They're part of learning.</p>
+      <p>Your reward? The correct answers will be revealed after you finish Question 60!</p>
+      <p>Remember: To learn math, do math!</p>
+    </section>
+    <div class="quiz-bar" aria-live="polite">
+      <div class="quiz-score">Score: <span id="score-text">0 / 60</span> <span>·</span> Answered: <span id="answered-text">0 / 60</span></div>
+      <div class="quiz-progress" aria-hidden="true"><div class="quiz-progress-fill" id="progress-fill"></div></div>
+      <div class="quiz-actions">
+        <button type="button" class="quiz-btn" id="retry-btn-top">Retry</button>
+      </div>
+      <p class="quiz-hint">Click an answer. Correct turns green with a check. Incorrect turns red. Your first answer is final.</p>
+    </div>
     <main id="exam-questions">
       <!-- Question 1 -->
-      <div class="question-card" id="q1">
+      <div class="question-card" id="q1" data-answer="B">
         <div class="question-text">1. Which one of the following statements defines a composite number?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> A natural number that has exactly two distinct factors.</li>
-          <li><strong>B.</strong> A natural number that has more than two distinct factors.</li>
-          <li><strong>C.</strong> A natural number that has less than two distinct factors.</li>
-          <li><strong>D.</strong> A natural number that has exactly two divisible.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> A natural number that has exactly two distinct factors.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> A natural number that has more than two distinct factors.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> A natural number that has less than two distinct factors.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> A natural number that has exactly two divisible.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 2 -->
-      <div class="question-card" id="q2">
+      <div class="question-card" id="q2" data-answer="B">
         <div class="question-text">2. Which one of the following numbers is a common multiple of $45$ and $75$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $235$</li>
-          <li><strong>B.</strong> $450$</li>
-          <li><strong>C.</strong> $560$</li>
-          <li><strong>D.</strong> $665$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $235$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $450$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $560$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $665$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 3 -->
-      <div class="question-card" id="q3">
+      <div class="question-card" id="q3" data-answer="C">
         <div class="question-text">3. Which one of the following numbers is the standard form of the rational number $\frac{2219}{7}$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $0.317 \times 10^{-3}$</li>
-          <li><strong>B.</strong> $3.17 \times 10^{-2}$</li>
-          <li><strong>C.</strong> $3.17 \times 10^{2}$</li>
-          <li><strong>D.</strong> $0.317 \times 10^{3}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $0.317 \times 10^{-3}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $3.17 \times 10^{-2}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $3.17 \times 10^{2}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $0.317 \times 10^{3}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 4 -->
-      <div class="question-card" id="q4">
-        <div class="question-text">
-          4. Given the system of linear equations $\begin{cases} a_1x + b_1y = c_1 \\ a_2x + b_2y = c_2 \end{cases}$ where $a_1, a_2, b_1, b_2, c_1$ and $c_2$ are constants and $a_2, b_2, c_2 \neq 0$ such that $\frac{a_1}{a_2} = \frac{b_1}{b_2} = \frac{c_1}{c_2}$, then which one of the following statements is true about the solutions of the system?
-        </div>
+      <div class="question-card" id="q4" data-answer="D">
+        <div class="question-text">4. Given the system of linear equations $\begin{cases} a_1x + b_1y = c_1 \\ a_2x + b_2y = c_2 \end{cases}$ where $a_1, a_2, b_1, b_2, c_1$ and $c_2$ are constants and $a_2, b_2, c_2 \neq 0$ such that $\frac{a_1}{a_2} = \frac{b_1}{b_2} = \frac{c_1}{c_2}$, then which one of the following statements is true about the solutions of the system?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> The system has a unique solution.</li>
-          <li><strong>B.</strong> The system has exactly two solutions.</li>
-          <li><strong>C.</strong> The system has no solution.</li>
-          <li><strong>D.</strong> The system has infinitely many solutions.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> The system has a unique solution.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> The system has exactly two solutions.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> The system has no solution.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> The system has infinitely many solutions.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 5 -->
-      <div class="question-card" id="q5">
+      <div class="question-card" id="q5" data-answer="A">
         <div class="question-text">5. Which one of the following sets is the solution of the equation $2x^2 + x = 3x - 1$ in the system of real numbers?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\{\}$</li>
-          <li><strong>B.</strong> $\left\{1, -\frac{1}{2}\right\}$</li>
-          <li><strong>C.</strong> $\left\{\frac{\sqrt{2}}{2}\right\}$</li>
-          <li><strong>D.</strong> $\left\{\frac{1}{2}, -\frac{\sqrt{2}}{2}\right\}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\{\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\left\{1, -\frac{1}{2}\right\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\left\{\frac{\sqrt{2}}{2}\right\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\left\{\frac{1}{2}, -\frac{\sqrt{2}}{2}\right\}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 6 -->
-      <div class="question-card" id="q6">
+      <div class="question-card" id="q6" data-answer="B">
         <div class="question-text">6. Which of the following sets does <strong>NOT</strong> describe the set of all natural numbers?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\{1, 2, 3, 4, \dots\}$</li>
-          <li><strong>B.</strong> $\{1, 2, 3, \dots, 1000\}$</li>
-          <li><strong>C.</strong> $\{x \in \mathbb{Z} : x &gt; 0\}$</li>
-          <li><strong>D.</strong> The set of all positive integers</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\{1, 2, 3, 4, \dots\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\{1, 2, 3, \dots, 1000\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\{x \in \mathbb{Z} : x &gt; 0\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> The set of all positive integers</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 7 -->
-      <div class="question-card" id="q7">
+      <div class="question-card" id="q7" data-answer="C">
         <div class="question-text">7. Let $A = \{-1, 0, 1\}$ and $B = \{a, b\}$ be two sets. Then which one of the following sets is equal to $A \times B$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\{(-1, a), (-1, b), (0, a), (0, b), (1, b), (a, 1)\}$</li>
-          <li><strong>B.</strong> $\{(a, -1), (b, -1), (a, 0), (b, 0), (b, 1), (1, a)\}$</li>
-          <li><strong>C.</strong> $\{(-1, a), (-1, b), (0, a), (0, b), (1, a), (1, b)\}$</li>
-          <li><strong>D.</strong> $\{(a, -1), (b, -1), (a, 0), (b, 0), (a, 1), (b, 1)\}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\{(-1, a), (-1, b), (0, a), (0, b), (1, b), (a, 1)\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\{(a, -1), (b, -1), (a, 0), (b, 0), (b, 1), (1, a)\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\{(-1, a), (-1, b), (0, a), (0, b), (1, a), (1, b)\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\{(a, -1), (b, -1), (a, 0), (b, 0), (a, 1), (b, 1)\}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 8 -->
-      <div class="question-card" id="q8">
+      <div class="question-card" id="q8" data-answer="D">
         <div class="question-text">8. Which of the following is the area of regular hexagon whose radius is $3\text{ cm}$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\frac{27}{2}\text{ cm}^2$</li>
-          <li><strong>B.</strong> $9\text{ cm}^2$</li>
-          <li><strong>C.</strong> $9\sqrt{3}\text{ cm}^2$</li>
-          <li><strong>D.</strong> $\frac{27}{2}\sqrt{3}\text{ cm}^2$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\frac{27}{2}\text{ cm}^2$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $9\text{ cm}^2$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $9\sqrt{3}\text{ cm}^2$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\frac{27}{2}\sqrt{3}\text{ cm}^2$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 9 -->
-      <div class="question-card" id="q9">
+      <div class="question-card" id="q9" data-answer="D">
         <div class="question-text">9. In $\triangle ABC$ and $\triangle EGF$, $AB = 4EG$, $2AC = 8EF$ and $GF = 0.25BC$. Then by which of the following similarity theorems the two triangles are similar?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> SAS</li>
-          <li><strong>B.</strong> AAA</li>
-          <li><strong>C.</strong> ASS</li>
-          <li><strong>D.</strong> SSS</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> SAS</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> AAA</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> ASS</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> SSS</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 10 -->
-      <div class="question-card" id="q10">
+      <div class="question-card" id="q10" data-answer="C">
         <div class="question-text">10. Which one of the following statements is true about variance of a given data?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> It is obtained by taking the difference between the largest and the smallest values in the data.</li>
-          <li><strong>B.</strong> It is obtained by taking the middle value of the data, where arranged in order of their magnitude.</li>
-          <li><strong>C.</strong> It measures the degree to which numerical data tend to spread from the mean.</li>
-          <li><strong>D.</strong> It measures the degree to which numerical data tend to lie close to the standard deviation.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> It is obtained by taking the difference between the largest and the smallest values in the data.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> It is obtained by taking the middle value of the data, where arranged in order of their magnitude.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> It measures the degree to which numerical data tend to spread from the mean.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> It measures the degree to which numerical data tend to lie close to the standard deviation.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 11 -->
-      <div class="question-card" id="q11">
+      <div class="question-card" id="q11" data-answer="B">
         <div class="question-text">11. If three identical coins are tossed once, then what is the probability of getting at least two heads?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\frac{1}{4}$</li>
-          <li><strong>B.</strong> $\frac{1}{2}$</li>
-          <li><strong>C.</strong> $\frac{3}{8}$</li>
-          <li><strong>D.</strong> $\frac{5}{8}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\frac{1}{4}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\frac{1}{2}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\frac{3}{8}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\frac{5}{8}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 12 -->
-      <div class="question-card" id="q12">
+      <div class="question-card" id="q12" data-answer="D">
         <div class="question-text">12. A bicycle travels $6\text{ km}$ to the east and then $4\text{ km}$ to the west. What is the displacement of the bicycle from the initial position to the final position?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $10\text{ km}$ to the west</li>
-          <li><strong>B.</strong> $10\text{ km}$ to the east</li>
-          <li><strong>C.</strong> $2\text{ km}$ to the west</li>
-          <li><strong>D.</strong> $2\text{ km}$ to the east</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $10\text{ km}$ to the west</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $10\text{ km}$ to the east</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $2\text{ km}$ to the west</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $2\text{ km}$ to the east</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 13 -->
-      <div class="question-card" id="q13">
+      <div class="question-card" id="q13" data-answer="B">
         <div class="question-text">13. Let $R = \{(x, y) : x, y \in \mathbb{N} \text{ and } x + 3y &lt; 8\}$ be a relation. Then what is the range of $R$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\{1\}$</li>
-          <li><strong>B.</strong> $\{1, 2\}$</li>
-          <li><strong>C.</strong> $\{1, 2, 3\}$</li>
-          <li><strong>D.</strong> $\{1, 2, 3, 4\}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\{1\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\{1, 2\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\{1, 2, 3\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\{1, 2, 3, 4\}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 14 -->
-      <div class="question-card" id="q14">
+      <div class="question-card" id="q14" data-answer="A">
         <div class="question-text">14. Consider two quadratic functions $f(x) = a(x - k)^2 + m$ and $g(x) = a(x - k)^2$ for $m &gt; 0$. Then which one of the following statements is true about the graphs of $f$ and $g$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> The graph of $f$ is obtained from the graph of $g$ by moving $m$ units upwards.</li>
-          <li><strong>B.</strong> The graph of $f$ is obtained from the graph of $g$ by moving $m$ units downwards.</li>
-          <li><strong>C.</strong> The graph of $f$ is obtained from the graph of $g$ by moving $m$ units to the left.</li>
-          <li><strong>D.</strong> The graph of $f$ is obtained from the graph of $g$ by moving $m$ units to the right.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> The graph of $f$ is obtained from the graph of $g$ by moving $m$ units upwards.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> The graph of $f$ is obtained from the graph of $g$ by moving $m$ units downwards.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> The graph of $f$ is obtained from the graph of $g$ by moving $m$ units to the left.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> The graph of $f$ is obtained from the graph of $g$ by moving $m$ units to the right.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 15 -->
-      <div class="question-card" id="q15">
+      <div class="question-card" id="q15" data-answer="A">
         <div class="question-text">15. What is the remainder when the polynomial function $f(x) = 4x^3 - 2x^2 + 2x + 1$ is divided by $x + \frac{1}{2}$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $-1$</li>
-          <li><strong>B.</strong> $2$</li>
-          <li><strong>C.</strong> $1$</li>
-          <li><strong>D.</strong> $\frac{1}{2}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $-1$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $2$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $1$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\frac{1}{2}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 16 -->
-      <div class="question-card" id="q16">
+      <div class="question-card" id="q16" data-answer="D">
         <div class="question-text">16. Given the polynomial function $f(x) = ax^5 - x^4 + bx + 1$, $a \neq 0$, then which of the following statements is true about the graph of $f$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> The graph of $f$ intersect the $y$-axis at a point $(0, -1)$.</li>
-          <li><strong>B.</strong> If $a &gt; 0$, the graph of $f$ increases in the domain of $f$.</li>
-          <li><strong>C.</strong> The graph of $f$ has at most five turning points.</li>
-          <li><strong>D.</strong> The graph of $f$ can intersect the $x$-axis in at most five points.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> The graph of $f$ intersect the $y$-axis at a point $(0, -1)$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> If $a &gt; 0$, the graph of $f$ increases in the domain of $f$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> The graph of $f$ has at most five turning points.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> The graph of $f$ can intersect the $x$-axis in at most five points.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 17 -->
-      <div class="question-card" id="q17">
+      <div class="question-card" id="q17" data-answer="D">
         <div class="question-text">17. What is the simplified form of the expression $\frac{32^{\sqrt{8}} \times 4^{\sqrt{2}}}{8^{\sqrt{32}}}$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $2^{\sqrt{2}}$</li>
-          <li><strong>B.</strong> $2^{-\sqrt{2}}$</li>
-          <li><strong>C.</strong> $2$</li>
-          <li><strong>D.</strong> $1$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $2^{\sqrt{2}}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $2^{-\sqrt{2}}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $2$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $1$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 18 -->
-      <div class="question-card" id="q18">
+      <div class="question-card" id="q18" data-answer="A">
         <div class="question-text">18. Which one of the following statements is true about the graphs of an exponential functions $f(x) = a^x$ and $g(x) = \left(\frac{1}{a}\right)^x$, where $a &gt; 1$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> Their domain is the set of all real numbers.</li>
-          <li><strong>B.</strong> Their range is the set of all real numbers.</li>
-          <li><strong>C.</strong> Both are increasing functions.</li>
-          <li><strong>D.</strong> Their $y$-intercept is $-1$.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> Their domain is the set of all real numbers.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> Their range is the set of all real numbers.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> Both are increasing functions.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> Their $y$-intercept is $-1$.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 19 -->
-      <div class="question-card" id="q19">
+      <div class="question-card" id="q19" data-answer="C">
         <div class="question-text">19. Which one of the following statements is true about the graphs of $f(x) = \left(\frac{1}{10}\right)^x$ and $g(x) = \log_{\frac{1}{10}} x$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> Both graphs intersect each other on the line $y = x$ at a point $(0, 0)$.</li>
-          <li><strong>B.</strong> The graph of $f$ is decreasing where as that of $g$ is increasing.</li>
-          <li><strong>C.</strong> The $x$-axis is a horizontal asymptote to one of graphs.</li>
-          <li><strong>D.</strong> The range of $f$ is the same as the range of $g$.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> Both graphs intersect each other on the line $y = x$ at a point $(0, 0)$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> The graph of $f$ is decreasing where as that of $g$ is increasing.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> The $x$-axis is a horizontal asymptote to one of graphs.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> The range of $f$ is the same as the range of $g$.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 20 -->
-      <div class="question-card" id="q20">
+      <div class="question-card" id="q20" data-answer="A">
         <div class="question-text">20. Which one of the following is equal to $\frac{3}{5}\pi$ in degree measure?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $108^\circ$</li>
-          <li><strong>B.</strong> $116^\circ$</li>
-          <li><strong>C.</strong> $118^\circ$</li>
-          <li><strong>D.</strong> $300^\circ$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $108^\circ$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $116^\circ$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $118^\circ$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $300^\circ$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 21 -->
-      <div class="question-card" id="q21">
+      <div class="question-card" id="q21" data-answer="D">
         <div class="question-text">21. Given that $\cos 75^\circ = \alpha$, then which one of the following has value $\alpha$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\cos(15^\circ)$</li>
-          <li><strong>B.</strong> $\cos(255^\circ)$</li>
-          <li><strong>C.</strong> $\cos(-245^\circ)$</li>
-          <li><strong>D.</strong> $\cos(-645^\circ)$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\cos(15^\circ)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\cos(255^\circ)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\cos(-245^\circ)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\cos(-645^\circ)$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 22 -->
-      <div class="question-card" id="q22">
+      <div class="question-card" id="q22" data-answer="C">
         <div class="question-text">22. What is the period of the function $y = \cos \theta$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $4\pi$</li>
-          <li><strong>B.</strong> $\pi$</li>
-          <li><strong>C.</strong> $2\pi$</li>
-          <li><strong>D.</strong> $3\pi$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $4\pi$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\pi$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $2\pi$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $3\pi$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 23 -->
-      <div class="question-card" id="q23">
+      <div class="question-card" id="q23" data-answer="A">
         <div class="question-text">23. Which one of the following is the area (in square unit) of the segment of the circle of radius $6$ units and central angle $90^\circ$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $9(\pi - 2)$</li>
-          <li><strong>B.</strong> $9(2\pi - 1)$</li>
-          <li><strong>C.</strong> $36(\pi - 2)$</li>
-          <li><strong>D.</strong> $36(2\pi - 1)$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $9(\pi - 2)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $9(2\pi - 1)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $36(\pi - 2)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $36(2\pi - 1)$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 24 -->
-      <div class="question-card" id="q24">
+      <div class="question-card" id="q24" data-answer="A">
         <div class="question-text">24. Let the chords $AC$ and $BD$ intersect at $E$. Suppose $m(\angle ACD) = 40^\circ$, $m(\angle ABC) = 100^\circ$ and $m(\angle AEB) = 105^\circ$ as given below.</div>
         <div style="text-align: center; margin: 1rem 0;">
           <svg width="240" height="240" viewBox="0 0 240 240" aria-label="Circle with intersecting chords AC and BD at E">
             <circle cx="120" cy="120" r="85" fill="none" stroke="#111827" stroke-width="2" />
-            <!-- Chord AC: A(149, 40), C(91, 200) -->
             <line x1="149" y1="40" x2="91" y2="200" stroke="#111827" stroke-width="2" />
-            <!-- Chord BD: D(55, 65), B(200, 149) -->
             <line x1="55" y1="65" x2="200" y2="149" stroke="#111827" stroke-width="2" />
-            <!-- Chord AB -->
             <line x1="149" y1="40" x2="200" y2="149" stroke="#111827" stroke-width="2" />
-            <!-- Intersection Point E -->
             <circle cx="128" cy="107" r="3.5" fill="#111827" />
-            <!-- Labels -->
             <text x="152" y="34" font-family="serif" font-weight="bold" font-size="15" fill="#111827">A</text>
             <text x="206" y="154" font-family="serif" font-weight="bold" font-size="15" fill="#111827">B</text>
             <text x="76" y="213" font-family="serif" font-weight="bold" font-size="15" fill="#111827">C</text>
@@ -705,202 +607,202 @@
         </div>
         <div class="question-text" style="margin-top: 0.25rem;">Then $m(\angle BAC)$ is equals to</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $35^\circ$</li>
-          <li><strong>B.</strong> $45^\circ$</li>
-          <li><strong>C.</strong> $40^\circ$</li>
-          <li><strong>D.</strong> $30^\circ$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $35^\circ$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $45^\circ$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $40^\circ$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $30^\circ$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 25 -->
-      <div class="question-card" id="q25">
+      <div class="question-card" id="q25" data-answer="B">
         <div class="question-text">25. A right circular cylinder has base radius $4\text{ units}$ and lateral surface area $18\pi$ square units. Which one of the following is the volume of the cylinder in cubic units?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $18\pi$</li>
-          <li><strong>B.</strong> $36\pi$</li>
-          <li><strong>C.</strong> $45\pi$</li>
-          <li><strong>D.</strong> $72\pi$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $18\pi$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $36\pi$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $45\pi$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $72\pi$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 26 -->
-      <div class="question-card" id="q26">
+      <div class="question-card" id="q26" data-answer="D">
         <div class="question-text">26. A solid figure is formed from a frustum of a right circular cone and a hemisphere at the top. The top and bottom radii of the circular cone are $6\text{ cm}$ and $8\text{ cm}$, respectively and its height is $9\text{ cm}$. Then what is the volume of the solid figure (in $\text{cm}^3$)?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $616\pi$</li>
-          <li><strong>B.</strong> $688\pi$</li>
-          <li><strong>C.</strong> $516\pi$</li>
-          <li><strong>D.</strong> $588\pi$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $616\pi$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $688\pi$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $516\pi$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $588\pi$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 27 -->
-      <div class="question-card" id="q27">
+      <div class="question-card" id="q27" data-answer="A">
         <div class="question-text">27. Which one of the following is the point that divides the line segment whose end points are $P(-3, 9)$ and $Q(2, -1)$ internally in the ratio of $3:2$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $(0, 3)$</li>
-          <li><strong>B.</strong> $(-1, 3)$</li>
-          <li><strong>C.</strong> $(-1, 4)$</li>
-          <li><strong>D.</strong> $(1, 5)$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $(0, 3)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $(-1, 3)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $(-1, 4)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $(1, 5)$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 28 -->
-      <div class="question-card" id="q28">
+      <div class="question-card" id="q28" data-answer="D">
         <div class="question-text">28. Which one of the following is the general form of the equation of the circle with center at $(-1, 0)$ and radius $\sqrt{3}$ units?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $(x + 1)^2 + y^2 = 3$</li>
-          <li><strong>B.</strong> $x^2 + (y + 1)^2 = 3$</li>
-          <li><strong>C.</strong> $x^2 + y^2 - 2x - 2 = 0$</li>
-          <li><strong>D.</strong> $x^2 + y^2 + 2x - 2 = 0$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $(x + 1)^2 + y^2 = 3$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $x^2 + (y + 1)^2 = 3$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $x^2 + y^2 - 2x - 2 = 0$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $x^2 + y^2 + 2x - 2 = 0$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 29 -->
-      <div class="question-card" id="q29">
+      <div class="question-card" id="q29" data-answer="A">
         <div class="question-text">29. Given the relation $R = \{(x, y) : x + y &gt; 1, y \leq 1\}$, which one of the following is equal to the domain of $R$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $(0, \infty)$</li>
-          <li><strong>B.</strong> $(-\infty, 1)$</li>
-          <li><strong>C.</strong> $[0, \infty)$</li>
-          <li><strong>D.</strong> $(-\infty, 1]$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $(0, \infty)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $(-\infty, 1)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $[0, \infty)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $(-\infty, 1]$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 30 -->
-      <div class="question-card" id="q30">
+      <div class="question-card" id="q30" data-answer="B">
         <div class="question-text">30. Let $f(x) = x^2 + 1$, for $x \leq 0$ be a given function. Then which one of the following functions is the inverse of $f$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $g(x) = 1 - \sqrt{x}$</li>
-          <li><strong>B.</strong> $g(x) = -\sqrt{x - 1}$</li>
-          <li><strong>C.</strong> $g(x) = \sqrt{x - 1}$</li>
-          <li><strong>D.</strong> $g(x) = \sqrt{x} - 1$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $g(x) = 1 - \sqrt{x}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $g(x) = -\sqrt{x - 1}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $g(x) = \sqrt{x - 1}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $g(x) = \sqrt{x} - 1$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 31 -->
-      <div class="question-card" id="q31">
+      <div class="question-card" id="q31" data-answer="C">
         <div class="question-text">31. Let $f(x) = \frac{p(x)}{q(x)}$, where $q(x) \neq 0$ be given. Then for which one of the following conditions does $f$ be a rational function?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $p(x)$ and $q(x)$ are radicals.</li>
-          <li><strong>B.</strong> $p(x)$ and $q(x)$ are trigonometric.</li>
-          <li><strong>C.</strong> $p(x)$ and $q(x)$ are polynomials.</li>
-          <li><strong>D.</strong> $p(x)$ and $q(x)$ are exponentials.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $p(x)$ and $q(x)$ are radicals.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $p(x)$ and $q(x)$ are trigonometric.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $p(x)$ and $q(x)$ are polynomials.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $p(x)$ and $q(x)$ are exponentials.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 32 -->
-      <div class="question-card" id="q32">
+      <div class="question-card" id="q32" data-answer="D">
         <div class="question-text">32. Let $f(x) = \frac{p_n x^n + p_{n-1} x^{n-1} + \dots + p_1 x + p_0}{q_n x^n + q_{n-1} x^{n-1} + \dots + q_1 x + q_0}$, $p_n \neq 0, q_n \neq 0$ where $f$ is written in lowest terms. Then which of the following is true about the asymptotes of the graph of $f$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $x = \frac{p_0}{q_0}$ is a vertical asymptote of $f$.</li>
-          <li><strong>B.</strong> $y = x + 1$ is an oblique asymptote of $f$.</li>
-          <li><strong>C.</strong> $x = \frac{p_n}{q_n}$ is a vertical asymptote of $f$.</li>
-          <li><strong>D.</strong> $y = \frac{p_n}{q_n}$ is a horizontal asymptote of $f$.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $x = \frac{p_0}{q_0}$ is a vertical asymptote of $f$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $y = x + 1$ is an oblique asymptote of $f$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $x = \frac{p_n}{q_n}$ is a vertical asymptote of $f$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $y = \frac{p_n}{q_n}$ is a horizontal asymptote of $f$.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 33 -->
-      <div class="question-card" id="q33">
+      <div class="question-card" id="q33" data-answer="B">
         <div class="question-text">33. Which of the following matrices is equal to $\begin{pmatrix} 0 &amp; 1.5 \\ -1 &amp; \sqrt{2} \end{pmatrix} - \begin{pmatrix} -1 &amp; 2.5 \\ 2 &amp; -2\sqrt{2} \end{pmatrix}$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\begin{pmatrix} 1 &amp; -1 \\ -3 &amp; \sqrt{2} \end{pmatrix}$</li>
-          <li><strong>B.</strong> $\begin{pmatrix} 1 &amp; -1 \\ -3 &amp; 3\sqrt{2} \end{pmatrix}$</li>
-          <li><strong>C.</strong> $\begin{pmatrix} 1 &amp; 1 \\ -3 &amp; -3\sqrt{2} \end{pmatrix}$</li>
-          <li><strong>D.</strong> $\begin{pmatrix} 1 &amp; 1 \\ -3 &amp; \sqrt{2} \end{pmatrix}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\begin{pmatrix} 1 &amp; -1 \\ -3 &amp; \sqrt{2} \end{pmatrix}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\begin{pmatrix} 1 &amp; -1 \\ -3 &amp; 3\sqrt{2} \end{pmatrix}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\begin{pmatrix} 1 &amp; 1 \\ -3 &amp; -3\sqrt{2} \end{pmatrix}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\begin{pmatrix} 1 &amp; 1 \\ -3 &amp; \sqrt{2} \end{pmatrix}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 34 -->
-      <div class="question-card" id="q34">
+      <div class="question-card" id="q34" data-answer="A">
         <div class="question-text">34. Let $A$ and $B$ be two matrices of the same order. Then which of the following is true about the product of matrices?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $2(AB) = A(2B)$</li>
-          <li><strong>B.</strong> $(AB)^t = A^t B^t$</li>
-          <li><strong>C.</strong> $(A + B)A = A^2 + AB$</li>
-          <li><strong>D.</strong> $AB = BA$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $2(AB) = A(2B)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $(AB)^t = A^t B^t$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $(A + B)A = A^2 + AB$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $AB = BA$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 35 -->
-      <div class="question-card" id="q35">
+      <div class="question-card" id="q35" data-answer="A">
         <div class="question-text">35. Which of the following matrices is the inverse of a matrix $A = \begin{pmatrix} 3 &amp; 0.5 \\ -1 &amp; 0 \end{pmatrix}$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\begin{pmatrix} 0 &amp; -1 \\ 2 &amp; 6 \end{pmatrix}$</li>
-          <li><strong>B.</strong> $\begin{pmatrix} 0 &amp; -1 \\ 2 &amp; -6 \end{pmatrix}$</li>
-          <li><strong>C.</strong> $\begin{pmatrix} 0 &amp; 1 \\ -2 &amp; 6 \end{pmatrix}$</li>
-          <li><strong>D.</strong> $\begin{pmatrix} 0 &amp; 1 \\ 2 &amp; -6 \end{pmatrix}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\begin{pmatrix} 0 &amp; -1 \\ 2 &amp; 6 \end{pmatrix}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\begin{pmatrix} 0 &amp; -1 \\ 2 &amp; -6 \end{pmatrix}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\begin{pmatrix} 0 &amp; 1 \\ -2 &amp; 6 \end{pmatrix}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\begin{pmatrix} 0 &amp; 1 \\ 2 &amp; -6 \end{pmatrix}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 36 -->
-      <div class="question-card" id="q36">
+      <div class="question-card" id="q36" data-answer="D">
         <div class="question-text">36. Let $A$ be a $3 \times 3$ matrix and $\det A = 2$. Then $\det(2A^t)$ is equals to</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $1$</li>
-          <li><strong>B.</strong> $\frac{1}{4}$</li>
-          <li><strong>C.</strong> $4$</li>
-          <li><strong>D.</strong> $16$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $1$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\frac{1}{4}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $4$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $16$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 37 -->
-      <div class="question-card" id="q37">
+      <div class="question-card" id="q37" data-answer="C">
         <div class="question-text">37. Given the system $\begin{cases} 2x + y = k_1 \\ 5x + 3y = k_2 \end{cases}$, if $(x_0, y_0)$ is the solution of the system, then which one of the following is equal to $y_0$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\begin{vmatrix} 1 &amp; k_1 \\ 3 &amp; k_2 \end{vmatrix}$</li>
-          <li><strong>B.</strong> $\begin{vmatrix} k_1 &amp; 2 \\ k_2 &amp; 5 \end{vmatrix}$</li>
-          <li><strong>C.</strong> $\begin{vmatrix} 2 &amp; k_1 \\ 5 &amp; k_2 \end{vmatrix}$</li>
-          <li><strong>D.</strong> $\begin{vmatrix} k_1 &amp; 1 \\ k_2 &amp; 3 \end{vmatrix}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\begin{vmatrix} 1 &amp; k_1 \\ 3 &amp; k_2 \end{vmatrix}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\begin{vmatrix} k_1 &amp; 2 \\ k_2 &amp; 5 \end{vmatrix}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\begin{vmatrix} 2 &amp; k_1 \\ 5 &amp; k_2 \end{vmatrix}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\begin{vmatrix} k_1 &amp; 1 \\ k_2 &amp; 3 \end{vmatrix}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 38 -->
-      <div class="question-card" id="q38">
+      <div class="question-card" id="q38" data-answer="C">
         <div class="question-text">38. Let $\mathbf{u} = (-1, 1)$, $\mathbf{v} = (3, -2)$ and $\mathbf{w} = (4, 3)$. Then what is $(\mathbf{u} + \mathbf{v}) + \mathbf{w}$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $(2, -1)$</li>
-          <li><strong>B.</strong> $(7, 1)$</li>
-          <li><strong>C.</strong> $(6, 2)$</li>
-          <li><strong>D.</strong> $(4, 4)$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $(2, -1)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $(7, 1)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $(6, 2)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $(4, 4)$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 39 -->
-      <div class="question-card" id="q39">
+      <div class="question-card" id="q39" data-answer="A">
         <div class="question-text">39. Which one of the following is the magnitude of the vector $2\left(-i + \frac{1}{2}\sqrt{5}j\right)$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $3$</li>
-          <li><strong>B.</strong> $\frac{3}{2}$</li>
-          <li><strong>C.</strong> $\frac{9}{2}$</li>
-          <li><strong>D.</strong> $6$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $3$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\frac{3}{2}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\frac{9}{2}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $6$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 40 -->
-      <div class="question-card" id="q40">
+      <div class="question-card" id="q40" data-answer="C">
         <div class="question-text">40. What is the image of the point $(0, 3)$ when it is reflected about the line $y = x + 1$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $(2, 4)$</li>
-          <li><strong>B.</strong> $(1, 2)$</li>
-          <li><strong>C.</strong> $(2, 1)$</li>
-          <li><strong>D.</strong> $(1, 4)$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $(2, 4)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $(1, 2)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $(2, 1)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $(1, 4)$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 41 -->
-      <div class="question-card" id="q41">
+      <div class="question-card" id="q41" data-answer="D">
         <div class="question-text">41. Which one of the following is a qualitative data?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> Amount of water in a tanker.</li>
-          <li><strong>B.</strong> Salary increments of workers.</li>
-          <li><strong>C.</strong> Number of cattle in a farm.</li>
-          <li><strong>D.</strong> Ranks given to special officers.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> Amount of water in a tanker.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> Salary increments of workers.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> Number of cattle in a farm.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> Ranks given to special officers.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 42 -->
-      <div class="question-card" id="q42">
+      <div class="question-card" id="q42" data-answer="B">
         <div class="question-text">42. Consider the data given the table below.</div>
         <div style="overflow-x: auto; margin: 1rem 0;">
           <table style="border-collapse: collapse; width: 100%; max-width: 520px; text-align: center;">
@@ -928,147 +830,147 @@
         </div>
         <div class="question-text" style="margin-top: 0.25rem;">What is the twentieth percentile of following data?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $18.0$</li>
-          <li><strong>B.</strong> $18.4$</li>
-          <li><strong>C.</strong> $18.6$</li>
-          <li><strong>D.</strong> $20$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $18.0$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $18.4$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $18.6$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $20$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 43 -->
-      <div class="question-card" id="q43">
+      <div class="question-card" id="q43" data-answer="D">
         <div class="question-text">43. Which one of the following is equal to $2!(6!)$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $240$</li>
-          <li><strong>B.</strong> $310$</li>
-          <li><strong>C.</strong> $720$</li>
-          <li><strong>D.</strong> $1440$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $240$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $310$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $720$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $1440$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 44 -->
-      <div class="question-card" id="q44">
+      <div class="question-card" id="q44" data-answer="D">
         <div class="question-text">44. What is the coefficient of $x^3 y^4$ in the expansion of $(x - 2y)^7$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $70$</li>
-          <li><strong>B.</strong> $35$</li>
-          <li><strong>C.</strong> $-280$</li>
-          <li><strong>D.</strong> $560$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $70$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $35$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $-280$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $560$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 45 -->
-      <div class="question-card" id="q45">
+      <div class="question-card" id="q45" data-answer="C">
         <div class="question-text">45. Given the $n^{\text{th}}$ term $a_n = (-1)^{n+1}\left(1 - \frac{2}{n}\right)$, then which of the following is true about terms of the sequence?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> The second term is $-1$.</li>
-          <li><strong>B.</strong> The third term is $-\frac{1}{3}$.</li>
-          <li><strong>C.</strong> The fourth term is negative.</li>
-          <li><strong>D.</strong> The sixth term is positive.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> The second term is $-1$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> The third term is $-\frac{1}{3}$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> The fourth term is negative.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> The sixth term is positive.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 46 -->
-      <div class="question-card" id="q46">
+      <div class="question-card" id="q46" data-answer="B">
         <div class="question-text">46. Let $A_n$ is the $n^{\text{th}}$ term of an arithmetic sequence with $A_3 = 4$ and $A_5 = \frac{24}{5}$, then which of the following is the sum of the first six terms?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $20$</li>
-          <li><strong>B.</strong> $\frac{126}{5}$</li>
-          <li><strong>C.</strong> $\frac{136}{5}$</li>
-          <li><strong>D.</strong> $30$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $20$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\frac{126}{5}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\frac{136}{5}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $30$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 47 -->
-      <div class="question-card" id="q47">
+      <div class="question-card" id="q47" data-answer="A">
         <div class="question-text">47. Let $\{a_n\}_{n=1}^{\infty}$ be a given sequence and $S_n$ be its $n^{\text{th}}$ partial sum. Which one of the following defines the series?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\sum_{n=1}^{\infty} a_n$</li>
-          <li><strong>B.</strong> $\sum_{n=1}^{\infty} a_n s_n$</li>
-          <li><strong>C.</strong> $\sum_{n=1}^{100} a_n$</li>
-          <li><strong>D.</strong> $\sum_{n=1}^{100} s_n$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\sum_{n=1}^{\infty} a_n$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\sum_{n=1}^{\infty} a_n s_n$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\sum_{n=1}^{100} a_n$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\sum_{n=1}^{100} s_n$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 48 -->
-      <div class="question-card" id="q48">
+      <div class="question-card" id="q48" data-answer="D">
         <div class="question-text">48. Which one of the following is divergent sequence?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\sum_{n=1}^{\infty} \left(\frac{-2}{7}\right)^{n+1}$</li>
-          <li><strong>B.</strong> $\sum_{n=1}^{\infty} \left(\frac{3}{5}\right)^n$</li>
-          <li><strong>C.</strong> $\sum_{n=1}^{\infty} 3^{1-n}$</li>
-          <li><strong>D.</strong> $\sum_{n=1}^{\infty} 2^{n+1}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\sum_{n=1}^{\infty} \left(\frac{-2}{7}\right)^{n+1}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\sum_{n=1}^{\infty} \left(\frac{3}{5}\right)^n$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\sum_{n=1}^{\infty} 3^{1-n}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\sum_{n=1}^{\infty} 2^{n+1}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 49 -->
-      <div class="question-card" id="q49">
+      <div class="question-card" id="q49" data-answer="D">
         <div class="question-text">49. For a given function $f$ if $f'(c) = 0$, then which one of the following is true about $f$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $y = c$ is a horizontal normal line of $f$.</li>
-          <li><strong>B.</strong> $f(c)$ is an absolute maximum value of $f$.</li>
-          <li><strong>C.</strong> $f$ has a vertical tangent line at $(c, f(c))$.</li>
-          <li><strong>D.</strong> $f$ has a horizontal tangent line at $(c, f(c))$.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $y = c$ is a horizontal normal line of $f$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $f(c)$ is an absolute maximum value of $f$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $f$ has a vertical tangent line at $(c, f(c))$.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $f$ has a horizontal tangent line at $(c, f(c))$.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 50 -->
-      <div class="question-card" id="q50">
+      <div class="question-card" id="q50" data-answer="C">
         <div class="question-text">50. Which one of the following is a local maximum point of the graph of the function $f(x) = x^3 - 3x^2 + 1$ on $[-1, 3]$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $(-1, -3)$</li>
-          <li><strong>B.</strong> $(2, -3)$</li>
-          <li><strong>C.</strong> $(0, 1)$</li>
-          <li><strong>D.</strong> $(3, 2)$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $(-1, -3)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $(2, -3)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $(0, 1)$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $(3, 2)$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 51 -->
-      <div class="question-card" id="q51">
+      <div class="question-card" id="q51" data-answer="A">
         <div class="question-text">51. What is the set of critical numbers of the function $f(x) = x^3 - 3x^2$?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\{0, 2\}$</li>
-          <li><strong>B.</strong> $\{0, 3\}$</li>
-          <li><strong>C.</strong> $\{0, 1\}$</li>
-          <li><strong>D.</strong> $\{1, 3\}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\{0, 2\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\{0, 3\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\{0, 1\}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\{1, 3\}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 52 -->
-      <div class="question-card" id="q52">
+      <div class="question-card" id="q52" data-answer="C">
         <div class="question-text">52. Which one of the following statements defines an integration?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> It is the process of finding the limit of a function.</li>
-          <li><strong>B.</strong> It is the process of finding the rate of change of a function.</li>
-          <li><strong>C.</strong> It is the process of finding the anti-derivative of a given function.</li>
-          <li><strong>D.</strong> It is the process of finding derivative of a given function.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> It is the process of finding the limit of a function.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> It is the process of finding the rate of change of a function.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> It is the process of finding the anti-derivative of a given function.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> It is the process of finding derivative of a given function.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 53 -->
-      <div class="question-card" id="q53">
+      <div class="question-card" id="q53" data-answer="D">
         <div class="question-text">53. Which of the following is <strong>NOT</strong> a characteristic of dispersion of data values?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> It measures scatteredness of values.</li>
-          <li><strong>B.</strong> It is a measure of variation of data values.</li>
-          <li><strong>C.</strong> It indicates how data values are spread.</li>
-          <li><strong>D.</strong> It indicates a central position of values.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> It measures scatteredness of values.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> It is a measure of variation of data values.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> It indicates how data values are spread.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> It indicates a central position of values.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 54 -->
-      <div class="question-card" id="q54">
+      <div class="question-card" id="q54" data-answer="B">
         <div class="question-text">54. Consider the following mid-semester examination results of students.<br>$15, 18, 9, 14, 16, 12, 19, 11, 15, 16$<br>Which one of the following is the quartile deviation of the data?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $1.8$</li>
-          <li><strong>B.</strong> $2.0$</li>
-          <li><strong>C.</strong> $2.5$</li>
-          <li><strong>D.</strong> $3.0$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $1.8$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $2.0$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $2.5$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $3.0$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 55 -->
-      <div class="question-card" id="q55">
+      <div class="question-card" id="q55" data-answer="C">
         <div class="question-text">55. The following is a grouped population data of test results of $20$ students.</div>
         <div style="overflow-x: auto; margin: 1rem 0;">
           <table style="border-collapse: collapse; width: 100%; max-width: 480px; text-align: center;">
@@ -1092,73 +994,286 @@
         </div>
         <div class="question-text" style="margin-top: 0.25rem;">Which one of the following is the coefficient of variation of the data?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $\frac{21\sqrt{19}}{3}$</li>
-          <li><strong>B.</strong> $\frac{20\sqrt{21}}{3}$</li>
-          <li><strong>C.</strong> $\frac{25\sqrt{19}}{3}$</li>
-          <li><strong>D.</strong> $\frac{19\sqrt{21}}{3}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $\frac{21\sqrt{19}}{3}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $\frac{20\sqrt{21}}{3}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $\frac{25\sqrt{19}}{3}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $\frac{19\sqrt{21}}{3}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 56 -->
-      <div class="question-card" id="q56">
+      <div class="question-card" id="q56" data-answer="A">
         <div class="question-text">56. A sample of students is to be taken in a region which contains $28$ schools. Due to large population, it is necessary that only $5$ schools are to be considered randomly. The students are to be selected by first arbitrarily selecting one number between one and the sampling interval, then which one of the following sampling techniques is more appropriate?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> Systematic sampling.</li>
-          <li><strong>B.</strong> Simple random sampling.</li>
-          <li><strong>C.</strong> Stratified sampling.</li>
-          <li><strong>D.</strong> Cluster sampling.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> Systematic sampling.</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> Simple random sampling.</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> Stratified sampling.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> Cluster sampling.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 57 -->
-      <div class="question-card" id="q57">
+      <div class="question-card" id="q57" data-answer="A">
         <div class="question-text">57. Consider the objective function $Z = 2x + y$ subject to the constraints $\begin{cases} x + y \geq 1 \\ x + 2y \leq 5 \\ x, y \geq 0 \end{cases}$<br>Then which one of the following numbers are the minimum and maximum values of $Z$, respectively?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $1$ and $10$</li>
-          <li><strong>B.</strong> $1$ and $2.5$</li>
-          <li><strong>C.</strong> $2.5$ and $10$</li>
-          <li><strong>D.</strong> $2$ and $11$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $1$ and $10$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $1$ and $2.5$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $2.5$ and $10$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $2$ and $11$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 58 -->
-      <div class="question-card" id="q58">
+      <div class="question-card" id="q58" data-answer="B">
         <div class="question-text">58. A car manufacturing company produces both diesel($x$) and electrical cars($y$). Each diesel car requires $12$ labour hours for manufacturing and $1$ labour hour for assembling. On the other hand, each electrical car requires $15$ labour hours for manufacturing and $2$ labour hours for assembling. In a week the company has a maximum of $240$ labour hours for manufacturing and $26$ labour hours for assembling. The company makes a profit of $180,000$ Birr on each diesel car and $230,000$ Birr on each electrical car. Which of the following inequalities describes the profit of the company in a week?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> $Z = 180,000x + 230,000y$<br>that subject to $\begin{cases} 12x + 15y \leq 240 \\ x + 2y \geq 26 \\ x, y \geq 0 \end{cases}$</li>
-          <li><strong>B.</strong> $Z = 180,000x + 230,000y$<br>that subject to $\begin{cases} 12x + 15y \leq 240 \\ x + 2y \leq 26 \\ x, y \geq 0 \end{cases}$</li>
-          <li><strong>C.</strong> $Z = 230,000x + 180,000y$<br>that subject to $\begin{cases} 12x + 15y \leq 240 \\ x + 2y \geq 26 \\ x, y \geq 0 \end{cases}$</li>
-          <li><strong>D.</strong> $Z = 230,000x + 180,000y$<br>that subject to $\begin{cases} 12x + 15y \leq 240 \\ x + 2y \leq 26 \\ x, y \geq 0 \end{cases}$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> $Z = 180,000x + 230,000y$<br>that subject to $\begin{cases} 12x + 15y \leq 240 \\ x + 2y \geq 26 \\ x, y \geq 0 \end{cases}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> $Z = 180,000x + 230,000y$<br>that subject to $\begin{cases} 12x + 15y \leq 240 \\ x + 2y \leq 26 \\ x, y \geq 0 \end{cases}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> $Z = 230,000x + 180,000y$<br>that subject to $\begin{cases} 12x + 15y \leq 240 \\ x + 2y \geq 26 \\ x, y \geq 0 \end{cases}$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> $Z = 230,000x + 180,000y$<br>that subject to $\begin{cases} 12x + 15y \leq 240 \\ x + 2y \leq 26 \\ x, y \geq 0 \end{cases}$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 59 -->
-      <div class="question-card" id="q59">
+      <div class="question-card" id="q59" data-answer="B">
         <div class="question-text">59. A person borrowed Birr $804,000$ to buy a car. He strictly agreed to pay Birr $300,000$ a down payment and the rest in two years with equal payment on a regular monthly basis. What should be his monthly payment?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> Birr $20,500$</li>
-          <li><strong>B.</strong> Birr $21,000$</li>
-          <li><strong>C.</strong> Birr $22,500$</li>
-          <li><strong>D.</strong> Birr $24,000$</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> Birr $20,500$</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> Birr $21,000$</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> Birr $22,500$</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> Birr $24,000$</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
-
       <!-- Question 60 -->
-      <div class="question-card" id="q60">
+      <div class="question-card" id="q60" data-answer="C">
         <div class="question-text">60. Which one of the following is a direct tax?</div>
         <ul class="options-list">
-          <li><strong>A.</strong> Value added tax (VAT).</li>
-          <li><strong>B.</strong> Turnover tax (TOT).</li>
-          <li><strong>C.</strong> Income tax.</li>
-          <li><strong>D.</strong> Excise tax.</li>
+          <li><button type="button" class="option-btn" data-choice="A"><strong>A.</strong> Value added tax (VAT).</button></li>
+          <li><button type="button" class="option-btn" data-choice="B"><strong>B.</strong> Turnover tax (TOT).</button></li>
+          <li><button type="button" class="option-btn" data-choice="C"><strong>C.</strong> Income tax.</button></li>
+          <li><button type="button" class="option-btn" data-choice="D"><strong>D.</strong> Excise tax.</button></li>
         </ul>
+        <p class="feedback" aria-live="polite"></p>
       </div>
     </main>
+    <section class="final-panel" id="final-panel" hidden>
+      <h2>Your final score</h2>
+      <div class="final-score" id="final-score-text">0 / 60</div>
+      <p id="final-message">Answer all 60 questions to see your final score.</p>
+      <button type="button" class="quiz-btn" id="show-answers-btn" hidden>See correct answers</button>
+      <button type="button" class="quiz-btn" id="retry-btn-bottom">Retry all questions</button>
+    </section>
 
+    <aside class="resource-disclaimer" aria-label="Important information">
+  <strong>About this resource:</strong>
+  <p>
+    This is an unofficial, community-sourced compilation of a previously administered
+    Ethiopian Grade 12 National Examination (ESSLCE), prepared for educational and
+    exam-preparation purposes. It is not an official publication of the Educational
+    Assessment and Examinations Service (EAES), and EAES has not reviewed or endorsed it.
+  </p>
+  <p>
+    These questions are from a past examination and are
+    <strong>not predictive of future exam content</strong>.
+    They are provided to help students practice, not to preview an upcoming examination.
+  </p>
+  <p>
+    Provided free for student and educational use.
+    <strong>Unauthorized use, resale, or redistribution is prohibited.</strong>
+  </p>
+</aside>
+
+    <section class="answer-key-print" aria-label="Answer key for print">
+      <h2>Answer Key</h2>
+      <p class="answer-key-note">Check after you finish. Do not look while solving.</p>
+      <div class="answer-key-grid">
+      <div><span>1</span><strong>B</strong></div>
+      <div><span>2</span><strong>B</strong></div>
+      <div><span>3</span><strong>C</strong></div>
+      <div><span>4</span><strong>D</strong></div>
+      <div><span>5</span><strong>A</strong></div>
+      <div><span>6</span><strong>B</strong></div>
+      <div><span>7</span><strong>C</strong></div>
+      <div><span>8</span><strong>D</strong></div>
+      <div><span>9</span><strong>D</strong></div>
+      <div><span>10</span><strong>C</strong></div>
+      <div><span>11</span><strong>B</strong></div>
+      <div><span>12</span><strong>D</strong></div>
+      <div><span>13</span><strong>B</strong></div>
+      <div><span>14</span><strong>A</strong></div>
+      <div><span>15</span><strong>A</strong></div>
+      <div><span>16</span><strong>D</strong></div>
+      <div><span>17</span><strong>D</strong></div>
+      <div><span>18</span><strong>A</strong></div>
+      <div><span>19</span><strong>C</strong></div>
+      <div><span>20</span><strong>A</strong></div>
+      <div><span>21</span><strong>D</strong></div>
+      <div><span>22</span><strong>C</strong></div>
+      <div><span>23</span><strong>A</strong></div>
+      <div><span>24</span><strong>A</strong></div>
+      <div><span>25</span><strong>B</strong></div>
+      <div><span>26</span><strong>D</strong></div>
+      <div><span>27</span><strong>A</strong></div>
+      <div><span>28</span><strong>D</strong></div>
+      <div><span>29</span><strong>A</strong></div>
+      <div><span>30</span><strong>B</strong></div>
+      <div><span>31</span><strong>C</strong></div>
+      <div><span>32</span><strong>D</strong></div>
+      <div><span>33</span><strong>B</strong></div>
+      <div><span>34</span><strong>A</strong></div>
+      <div><span>35</span><strong>A</strong></div>
+      <div><span>36</span><strong>D</strong></div>
+      <div><span>37</span><strong>C</strong></div>
+      <div><span>38</span><strong>C</strong></div>
+      <div><span>39</span><strong>A</strong></div>
+      <div><span>40</span><strong>C</strong></div>
+      <div><span>41</span><strong>D</strong></div>
+      <div><span>42</span><strong>B</strong></div>
+      <div><span>43</span><strong>D</strong></div>
+      <div><span>44</span><strong>D</strong></div>
+      <div><span>45</span><strong>C</strong></div>
+      <div><span>46</span><strong>B</strong></div>
+      <div><span>47</span><strong>A</strong></div>
+      <div><span>48</span><strong>D</strong></div>
+      <div><span>49</span><strong>D</strong></div>
+      <div><span>50</span><strong>C</strong></div>
+      <div><span>51</span><strong>A</strong></div>
+      <div><span>52</span><strong>C</strong></div>
+      <div><span>53</span><strong>D</strong></div>
+      <div><span>54</span><strong>B</strong></div>
+      <div><span>55</span><strong>C</strong></div>
+      <div><span>56</span><strong>A</strong></div>
+      <div><span>57</span><strong>A</strong></div>
+      <div><span>58</span><strong>B</strong></div>
+      <div><span>59</span><strong>B</strong></div>
+      <div><span>60</span><strong>C</strong></div>
+      </div>
+    </section>
     <footer class="site-footer">
       <a href="https://mathmadeeasybetty.com/">MathMadeEasyBetty.com</a>
       <span> · To Learn Math Do Math.</span>
     </footer>
   </div>
+<script>
+  // ANSWER KEY - single place to edit. Change one letter here and the matching data-answer in the HTML above if your official key differs.
+  // Q42 uses the (N+1) percentile method: position 7.2, interpolation gives 18.4. Q54 uses median of halves: Q1 12, Q3 16, QD 2.0.
+  var ANSWERS = {1:"B",2:"B",3:"C",4:"D",5:"A",6:"B",7:"C",8:"D",9:"D",10:"C",11:"B",12:"D",13:"B",14:"A",15:"A",16:"D",17:"D",18:"A",19:"C",20:"A",21:"D",22:"C",23:"A",24:"A",25:"B",26:"D",27:"A",28:"D",29:"A",30:"B",31:"C",32:"D",33:"B",34:"A",35:"A",36:"D",37:"C",38:"C",39:"A",40:"C",41:"D",42:"B",43:"D",44:"D",45:"C",46:"B",47:"A",48:"D",49:"D",50:"C",51:"A",52:"C",53:"D",54:"B",55:"C",56:"A",57:"A",58:"B",59:"B",60:"C"};
+  var TOTAL = 60;
+  var score = 0;
+  var answered = 0;
+  var scoreText = document.getElementById("score-text");
+  var answeredText = document.getElementById("answered-text");
+  var progressFill = document.getElementById("progress-fill");
+  var finalPanel = document.getElementById("final-panel");
+  var finalScoreText = document.getElementById("final-score-text");
+  var finalMessage = document.getElementById("final-message");
+  function updateBar() {
+    scoreText.textContent = score + " / " + TOTAL;
+    answeredText.textContent = answered + " / " + TOTAL;
+    progressFill.style.width = (answered / TOTAL * 100) + "%";
+  }
+  function showFinal() {
+    var pct = Math.round(score / TOTAL * 100);
+    finalScoreText.textContent = score + " / " + TOTAL + "  (" + pct + "%)";
+    var showBtn = document.getElementById("show-answers-btn");
+    if (showBtn) { showBtn.hidden = false; showBtn.disabled = false; showBtn.textContent = "See correct answers"; }
+    if (answered < TOTAL) {
+      finalMessage.textContent = "You answered " + answered + " of 60. Unanswered questions are shown as correct answers and do not add to the score.";
+    } else if (score === TOTAL) {
+      finalMessage.textContent = "Perfect score. Well done.";
+    } else if (pct >= 70) {
+      finalMessage.textContent = "Strong result. Review the questions marked incorrect.";
+    } else if (pct >= 50) {
+      finalMessage.textContent = "Good effort. Review the questions marked incorrect and retry.";
+    } else {
+      finalMessage.textContent = "Keep practicing. Review the questions marked incorrect and retry.";
+    }
+    finalPanel.hidden = false;
+  }
+  function lockCard(card) {
+    var btns = card.querySelectorAll(".option-btn");
+    btns.forEach(function(b){ b.disabled = true; });
+  }
+  function revealCard(card, correct) {
+    var btns = card.querySelectorAll(".option-btn");
+    btns.forEach(function(b){ b.disabled = true; });
+    var correctBtn = card.querySelector('.option-btn[data-choice="' + correct + '"]');
+    if (correctBtn) correctBtn.classList.add("is-correct");
+  }
+  function onChoose(event) {
+    var btn = event.currentTarget;
+    var card = btn.closest(".question-card");
+    if (!card || card.dataset.answered === "1") return;
+    var qNum = parseInt(card.id.replace("q", ""), 10);
+    var correct = ANSWERS[qNum] || card.dataset.answer;
+    var choice = btn.dataset.choice;
+    card.dataset.answered = "1";
+    answered += 1;
+    var feedback = card.querySelector(".feedback");
+    btn.classList.add("is-selected");
+    if (choice === correct) {
+      score += 1;
+      btn.classList.add("is-correct");
+      feedback.textContent = "\u2713 Correct.";
+      feedback.className = "feedback correct";
+    } else {
+      btn.classList.add("is-wrong");
+      feedback.textContent = "\u2715 Incorrect.";
+      feedback.className = "feedback wrong";
+    }
+    lockCard(card);
+    updateBar();
+    if (answered === TOTAL) showFinal();
+  }
+  function showAllAnswers() {
+    // Gated: only after all 60 tried. Reveals correct letter for wrong answers, does not change score.
+    if (answered < TOTAL) return;
+    var cards = document.querySelectorAll(".question-card");
+    var firstWrong = null;
+    cards.forEach(function(card){
+      var qNum = parseInt(card.id.replace("q", ""), 10);
+      var correct = ANSWERS[qNum] || card.dataset.answer;
+      var selected = card.querySelector(".option-btn.is-selected, .option-btn.is-wrong");
+      var isCorrect = selected && selected.dataset.choice === correct;
+      if (isCorrect) return;
+      var correctBtn = card.querySelector('.option-btn[data-choice="' + correct + '"]');
+      if (correctBtn) correctBtn.classList.add("is-correct");
+      var feedback = card.querySelector(".feedback");
+      if (feedback) {
+        feedback.textContent = "Incorrect. Correct answer: " + correct + ".";
+        feedback.className = "feedback wrong";
+      }
+      if (!firstWrong) firstWrong = card;
+    });
+    var showBtn = document.getElementById("show-answers-btn");
+    if (showBtn) { showBtn.textContent = "Answers revealed"; showBtn.disabled = true; }
+    if (firstWrong) firstWrong.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function retryAll() {
+    score = 0;
+    answered = 0;
+    document.querySelectorAll(".question-card").forEach(function(card){
+      delete card.dataset.answered;
+      card.querySelectorAll(".option-btn").forEach(function(b){
+        b.disabled = false;
+        b.classList.remove("is-correct", "is-wrong", "is-selected");
+      });
+      var fb = card.querySelector(".feedback");
+      fb.textContent = "";
+      fb.className = "feedback";
+    });
+    finalPanel.hidden = true;
+    var showBtn2 = document.getElementById("show-answers-btn");
+    if (showBtn2) { showBtn2.hidden = true; showBtn2.disabled = false; showBtn2.textContent = "See correct answers"; }
+    updateBar();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  document.querySelectorAll(".option-btn").forEach(function(b){ b.addEventListener("click", onChoose); });
+  document.getElementById("show-answers-btn").addEventListener("click", showAllAnswers);
+  document.getElementById("retry-btn-top").addEventListener("click", retryAll);
+  document.getElementById("retry-btn-bottom").addEventListener("click", retryAll);
+  updateBar();
+</script>
 </body>
 </html>
